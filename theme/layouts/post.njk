@@ -1,0 +1,10 @@
+---
+layout: base.njk
+---
+<article class="post">
+  <h1>{{ title }}</h1>
+  {% if page.date %}
+    <p><time datetime="{{ page.date.toISOString() }}">{{ page.date | readableDate }}</time></p>
+  {% endif %}
+  {{ content | safe }}
+</article>

@@ -1,0 +1,11 @@
+<header class="site-header">
+  <p>Parent theme header</p>
+  <a class="site-title" href="{{ '/' | url }}">{{ site.title or "Example Site" }}</a>
+  <nav aria-label="Main">
+    <ul>
+      {% for item in site.navigation %}
+        <li><a href="{{ item.url | url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+</header>
